@@ -1,4 +1,4 @@
 projects:
   DR_TEST: 1
   DR_AST: 1
-  DR_UEB: 0
+  DR_UEB: 1
